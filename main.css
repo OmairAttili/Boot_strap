@@ -1,0 +1,13 @@
+.nav-link{
+    color: #FFFF;
+}
+.navbar-nav .nav-link.active{
+    color: #FFFF;
+}
+.btn-outline-success{
+    border: solid 2px;
+}
+.nav-item:hover  a{
+    color: aquamarine;
+    transition-delay: 0.2s;
+}
